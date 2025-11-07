@@ -1,0 +1,11 @@
+/target
+
+**/.DS_Store
+.DS_Store
+
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+temp/
